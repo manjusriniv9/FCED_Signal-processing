@@ -10,3 +10,9 @@ Open notebooks/mimii_valve_stft_project.ipynb and run all cells.
 
 #Set path to data
 data = Path("../data/valve")
+
+## Reproducibility
+
+The random seed is set to 42. The file `valve_sample_manifest.csv` saves the recordings used in the experiment. The file can bed used to keep the sample consistent if the notebook is rerun.
+
+Run the notebook from top to bottom.
